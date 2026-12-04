@@ -7,233 +7,248 @@ nav_order: 10
 ---
 
 # Tags til tidsregistrering
-Formålet med disse tags er at sikre **ensartet og sammenlignelig tidsregistrering** i OS2-sekretariatet.
 
-Hver tidsregistrering skal have **ét primært tag**, som beskriver hvilken type arbejde der er udført.
+Tags sikrer ensartet og sammenlignelig tidsregistrering på tværs af OS2s produkter, projekter og sekretariatsarbejde. De tager udgangspunkt i OS2s ti ydelsesområder og fem supplerende registreringskategorier.
 
-## Overblik over tags og formål
+Hver opgave, der bruges til tidsregistrering, skal have ét arbejdstype-tag. Standardopgaverne er allerede tagget. Hvis du opretter en særskilt opgave, skal du anvende et af de eksisterende tags med præcis den stavemåde, der fremgår nedenfor.
 
-| Tag | Formål (kort fortalt) |
-|-----|-----------------------|
-| [Strategi & interessevaretagelse](#strategi-interessevaretagelse) | Retning, positionering og ekstern strategisk påvirkning |
-| [Governance & bestyrelsesbetjening](#governance-bestyrelsesbetjening) | Formelle beslutningsprocesser og styring |
-| [Produkt-/projektstøtte (udvikling)](#produkt-projektstøtte-udvikling) | Fremdrift og udvikling af produkter og projekter |
-| [Produkt-/projektstøtte (drift)](#produkt-projektstøtte-drift) | Stabilisering og løbende opfølgning på produkter |
-| [Kommunikation & synlighed](#kommunikation-synlighed) | Formidling, synlighed og repræsentation |
-| [Fællesskab & relationer](#fællesskab-relationer) | Medlemsdialog, engagement og samarbejdskultur |
-| [Administration & intern drift](#administration-intern-drift) | Praktisk og administrativ understøttelse |
-| [Ledelse & personale](#ledelse-personale) | Ledelse, trivsel og intern prioritering |
-| [Kompetenceudvikling & læring](#kompetenceudvikling-læring) | Faglig opdatering og kompetenceopbygning |
-| [Pause](#pause) | Betalt pause i arbejdstiden |
-| [Fravær](#fravær) | Ferie, sygdom og andet fravær |
-| [Møde – internt](#møde-internt) | Internt møde uden tydelig primær fagkategori |
-| [Transport](#transport) | Transport uden aktivt arbejde |
+Se også [standardopgaverne](opgaver_tidsregistrering).
+
+## Overblik
+
+### Ydelsesområder
+
+| Tag | Formål |
+| --- | --- |
+| [Strategisk ledelse og foreningsudvikling](#tag-1) | Udvikling af foreningens retning, prioriteringer og ledelse. |
+| [Governance og organisationsudvikling](#tag-2) | Udvikling og anvendelse af governance samt organisering og koordinering af produktfællesskaber. |
+| [Fællesskab på tværs af projekter og produkter](#tag-3) | Styrkelse af samarbejde, videndeling og fælles læring mellem produkt- og projektfællesskaber. |
+| [Produktmodning og innovationsstøtte](#tag-4) | Modning af idéer og understøttelse af udvikling af nye eller eksisterende produkter. |
+| [IT-arkitektur og teknisk kvalitet](#tag-5) | Understøttelse af teknisk kvalitet, sikkerhed, genbrug og bæredygtig arkitektur. |
+| [Kommunikation og medlemsrelationer](#tag-6) | Formidling af OS2 og produkterne samt dialog med medlemmer og potentielle medlemmer. |
+| [Arrangementer og netværk](#tag-7) | Planlægning, gennemførelse og deltagelse i arrangementer og netværk, hvor arrangementet eller netværket er det primære formål. |
+| [Forretningsdrift og administration](#tag-8) | Administrativ og praktisk understøttelse af foreningen, sekretariatet og produkterne. |
+| [Fælles værktøjskasse metoder og principper](#tag-9) | Udvikling og vedligeholdelse af genanvendelige værktøjer, metoder, principper og vejledninger til fællesskabet. |
+| [Interessevaretagelse og strategiske relationer](#tag-10) | Varetagelse af OS2s interesser og udvikling af strategiske relationer nationalt og internationalt. |
+
+### Supplerende registreringskategorier
+
+| Tag | Formål |
+| --- | --- |
+| [Pause](#tag-11) | Registrering af betalt frokostpause. |
+| [Fravær](#tag-12) | Registrering af fravær fra arbejdet uden angivelse af årsag. |
+| [Kompetenceudvikling & læring](#tag-13) | Aktiviteter, hvor det primære formål er medarbejderens faglige udvikling. |
+| [Intern tid](#tag-14) | Generel intern mødetid uden et tydeligt fagligt ydelsesformål. |
+| [Transport](#tag-15) | Transporttid uden aktivt arbejde, når transporten indgår i den tid, der skal registreres. |
 
 ## Tag-definitioner
 
-### Strategi & interessevaretagelse {#strategi-interessevaretagelse}
+### Strategisk ledelse og foreningsudvikling {#tag-1}
 
 **Bruges når**
 
-Arbejdet handler om OS2’s overordnede retning, positionering eller strategiske påvirkning.
+Udvikling af foreningens retning, prioriteringer og ledelse.
 
 **Typiske situationer**
 
-- Udvikling af strategiske satsninger  
-- Dialog med KL, KOMBIT, ministerier og styrelser, EU og OSPO’er  
-- Udarbejdelse af strategiske notater og positioner  
-- Høringssvar og policy-arbejde  
+Strategiarbejde, bestyrelsesmøder, beslutningsoplæg, generalforsamling og personaleledelse.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet vedrører konkret produktdrift eller almindelig bestyrelsesbetjening.
+Ekstern interessevaretagelse registreres under Interessevaretagelse og strategiske relationer. Generelle interne møder uden et tydeligt fagligt formål registreres som Intern tid.
 
-### Governance & bestyrelsesbetjening {#governance-bestyrelsesbetjening}
+### Governance og organisationsudvikling {#tag-2}
 
 **Bruges når**
 
-Arbejdet vedrører formel styring, beslutningsgrundlag og rapportering.
+Udvikling og anvendelse af governance samt organisering og koordinering af produktfællesskaber.
 
 **Typiske situationer**
 
-- Forberedelse af bestyrelsesmøder  
-- Udarbejdelse af beslutningsoplæg  
-- Porteføljeoverblik  
-- Udvikling af governance-modeller  
-- Generalforsamling  
+Styre- og koordinationsgrupper, rollefordeling, governance-rapporter, selvevaluering, opfølgning på leverancer og organisatorisk sparring.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet er almindelig administration eller strategisk interessevaretagelse.
+Tekniske vurderinger registreres under IT-arkitektur og teknisk kvalitet. Udvikling af generiske værktøjer registreres under Fælles værktøjskasse metoder og principper.
 
-### Produkt-/projektstøtte (udvikling) {#produkt-projektstøtte-udvikling}
+### Fællesskab på tværs af projekter og produkter {#tag-3}
 
 **Bruges når**
 
-Arbejdet bidrager til fremdrift, udvikling eller forbedring af produkter eller projekter.
+Styrkelse af samarbejde, videndeling og fælles læring mellem produkt- og projektfællesskaber.
 
 **Typiske situationer**
 
-- Projektmodning  
-- Udvikling af værktøjer og skabeloner  
-- Rådgivning om udvikling  
-- Udarbejdelse af dokumentation og best practice  
+Erfaringsudveksling mellem produktkoordinatorer, tværgående faggrupper og fælles afklaring af behov.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet handler om stabil drift, møder eller opfølgning på eksisterende leverancer.
+Koordinering inden for ét produkt registreres efter det faglige formål, typisk Governance og organisationsudvikling. Praktisk arrangementsarbejde registreres under Arrangementer og netværk.
 
-### Produkt-/projektstøtte (drift) {#produkt-projektstøtte-drift}
+### Produktmodning og innovationsstøtte {#tag-4}
 
 **Bruges når**
 
-Arbejdet handler om stabilisering, koordinering og vedligehold af eksisterende produkter.
+Modning af idéer og understøttelse af udvikling af nye eller eksisterende produkter.
 
 **Typiske situationer**
 
-- Styregrupper  
-- Koordinationsgrupper  
-- Leverandøropfølgning  
-- Incident-håndtering  
-- Løbende opfølgning  
+Behovsafdækning, foranalyse, projektopstart, konceptudvikling, udviklingsprioritering og afklaring af potentiale for fælles løsninger.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet udvikler nyt eller forbedrer strukturer.
+Løbende organisering af etablerede produktfællesskaber registreres under Governance og organisationsudvikling. Teknisk rådgivning registreres under IT-arkitektur og teknisk kvalitet.
 
-### Kommunikation & synlighed {#kommunikation-synlighed}
+### IT-arkitektur og teknisk kvalitet {#tag-5}
 
 **Bruges når**
 
-Arbejdet handler om formidling, synlighed og kommunikation.
+Understøttelse af teknisk kvalitet, sikkerhed, genbrug og bæredygtig arkitektur.
 
 **Typiske situationer**
 
-- Nyhedsbreve  
-- Artikler  
-- SoMe  
-- Oplæg  
-- Presse  
-- Produktkommunikation  
+Teknisk sparring, arkitekturgennemgang, kodebaser, integrationer, standarder, sårbarheder og teknisk vurdering af leverancer.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet primært er strategisk eller governance.
+Udarbejdelse af generiske tekniske vejledninger og skabeloner registreres under Fælles værktøjskasse metoder og principper.
 
-### Fællesskab & relationer {#fællesskab-relationer}
+### Kommunikation og medlemsrelationer {#tag-6}
 
 **Bruges når**
 
-Arbejdet handler om relationer, engagement og samarbejdskultur.
+Formidling af OS2 og produkterne samt dialog med medlemmer og potentielle medlemmer.
 
 **Typiske situationer**
 
-- Medlemsdialog  
-- Onboarding  
-- Facilitering af netværk  
-- Konflikthåndtering  
-- Forventningsafstemning  
+Nyhedsbreve, hjemmeside, sociale medier, presse, produktnyheder, medlemsdialog og introduktion til OS2.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet er ren produktdrift eller administration.
+Registrering af medlemsdata og aftaler hører under Forretningsdrift og administration. Strategisk påvirkning af eksterne aktører hører under Interessevaretagelse og strategiske relationer.
 
-### Administration & intern drift {#administration-intern-drift}
+### Arrangementer og netværk {#tag-7}
 
 **Bruges når**
 
-Arbejdet vedrører praktisk og administrativ understøttelse af sekretariatet.
+Planlægning, gennemførelse og deltagelse i arrangementer og netværk, hvor arrangementet eller netværket er det primære formål.
 
 **Typiske situationer**
 
-- Økonomi  
-- Fakturaer  
-- Kontrakter  
-- Medlemsdata  
-- Tidsregistrering  
-- Systemdrift  
+Community meetups, konferencer, messer, netværksmøder, webinarer og praktisk arrangementskoordinering.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet er strategisk, relationelt eller udviklingsorienteret.
+Deltagelse med primært læringsformål registreres under Kompetenceudvikling & læring. Strategisk dialog og konkrete faglige arbejdsopgaver registreres under deres respektive ydelsesområder.
 
-### Ledelse & personale {#ledelse-personale}
+### Forretningsdrift og administration {#tag-8}
 
 **Bruges når**
 
-Arbejdet vedrører ledelse og organisering af medarbejdere.
+Administrativ og praktisk understøttelse af foreningen, sekretariatet og produkterne.
 
 **Typiske situationer**
 
-- 1:1 samtaler  
-- MUS  
-- Trivsel  
-- Prioritering og kapacitetsplanlægning  
-- Rekruttering  
-- Procesforbedring internt  
+Budget, fakturaer, kontraktadministration, tilslutningsaftaler, CRM, postkasser, tidsregistrering og drift af interne systemer.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Arbejdet handler om produkter eller fællesskabet eksternt.
+Strategisk økonomiudvikling hører under Strategisk ledelse og foreningsudvikling. Faglig leverandørkoordinering registreres efter formålet.
 
-### Kompetenceudvikling & læring {#kompetenceudvikling-læring}
+### Fælles værktøjskasse metoder og principper {#tag-9}
 
 **Bruges når**
 
-Arbejdet primært har læring som formål.
+Udvikling og vedligeholdelse af genanvendelige værktøjer, metoder, principper og vejledninger til fællesskabet.
 
 **Typiske situationer**
 
-- Kurser  
-- Konferencer med læringsformål  
-- Faglig opdatering  
-- Intern videndeling  
+Governance-skabeloner, kontraktskabeloner, tekniske guides, fælles processer og dokumentationsstandarder.
 
-**Bruges ikke når**
+**Afgrænsning**
 
-Konferencen primært er repræsentation eller oplæg (så er det Kommunikation).
+Anvendelse af værktøjerne på et konkret produkt registreres under det ydelsesområde, som arbejdet understøtter.
 
-### Pause {#pause}
+### Interessevaretagelse og strategiske relationer {#tag-10}
 
 **Bruges når**
 
-Registrering af betalt pause (fx frokost), hvis den indgår i arbejdstiden.
-
-**Bruges ikke når**
-
-Der arbejdes aktivt under pausen eller pausen er fravær/fritid.
-
-### Fravær {#fravær}
-
-**Bruges når**
-
-Medarbejderen ikke udfører arbejde.
+Varetagelse af OS2s interesser og udvikling af strategiske relationer nationalt og internationalt.
 
 **Typiske situationer**
 
-- Ferie  
-- Sygdom  
-- Barn syg  
-- Afspadsering  
-- Barsel  
-- Korttidsfravær  
+Dialog med KL, KOMBIT, Digitaliseringsstyrelsen, EU og OSPO-netværk, høringssvar, policyarbejde og strategiske partnerskaber.
 
-### Møde – internt {#møde-internt}
+**Afgrænsning**
 
-**Bruges når**
+Almindelig medlemsdialog registreres under Kommunikation og medlemsrelationer. Intern strategiudvikling registreres under Strategisk ledelse og foreningsudvikling.
 
-Et internt møde ikke entydigt kan kategoriseres under en anden arbejdstype.
-
-**Vigtig regel**
-
-Hvis mødet har et klart formål (fx strategi, produktdrift eller governance), skal det registreres under den relevante arbejdstype – ikke her.
-
-### Transport {#transport}
+### Pause {#tag-11}
 
 **Bruges når**
 
-Der transporteres uden at udføre aktivt arbejde.
+Registrering af betalt frokostpause.
 
-**Bruges ikke når**
+**Typiske situationer**
 
-Transporttiden anvendes til aktivt arbejde (fx forberedelse i tog).
+Frokostpause, når den indgår i arbejdstiden.
+
+**Afgrænsning**
+
+Aktivt arbejde under frokosten registreres efter arbejdets formål. Ubetalt fritid registreres ikke som pause.
+
+### Fravær {#tag-12}
+
+**Bruges når**
+
+Registrering af fravær fra arbejdet uden angivelse af årsag.
+
+**Typiske situationer**
+
+Ferie, sygdom og andet fravær, der skal registreres.
+
+**Afgrænsning**
+
+Angiv ikke årsagen til fraværet i opgavetitel eller kommentar.
+
+### Kompetenceudvikling & læring {#tag-13}
+
+**Bruges når**
+
+Aktiviteter, hvor det primære formål er medarbejderens faglige udvikling.
+
+**Typiske situationer**
+
+Kurser, faglig læsning, intern læring og konferencedeltagelse med læringsformål.
+
+**Afgrænsning**
+
+Leverancer til fællesskabet og fagligt arbejde på produkter registreres under det relevante ydelsesområde.
+
+### Intern tid {#tag-14}
+
+**Bruges når**
+
+Generel intern mødetid uden et tydeligt fagligt ydelsesformål.
+
+**Typiske situationer**
+
+Generelle sekretariatsmøder, interne ITK-møder og fælles orientering.
+
+**Afgrænsning**
+
+Møder om konkrete produkter, strategi, governance eller andre ydelsesområder registreres efter deres faglige formål.
+
+### Transport {#tag-15}
+
+**Bruges når**
+
+Transporttid uden aktivt arbejde, når transporten indgår i den tid, der skal registreres.
+
+**Typiske situationer**
+
+Rejsetid til møder, konferencer og arrangementer uden aktiv opgaveløsning.
+
+**Afgrænsning**
+
+Aktivt arbejde under transport registreres under den relevante standardopgave. Registrer ikke samme tid to gange.

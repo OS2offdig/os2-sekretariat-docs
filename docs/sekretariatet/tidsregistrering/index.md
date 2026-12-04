@@ -13,121 +13,97 @@ has_toc: true
 
 ## Formål
 
-Formålet med tidsregistrering i OS2-sekretariatet er at skabe **gennemsigtighed, læring og overblik** over, hvordan vores tid anvendes på tværs af produkter, fællesskab og drift. Systemet skal være enkelt at bruge, let at forstå og give meningsfuld rapportering.
-
+Tidsregistrering skal skabe gennemsigtighed og overblik over, hvordan OS2-sekretariatet anvender sin tid på tværs af produkter, projekter og ydelsesområder. Den skal give et grundlag for dialog om prioritering, kapacitet og ressourceforbrug og være enkel at bruge i hverdagen.
 
 ## 1. Grundidé
 
-Registrering sker i **[Leantime](https://itk-leantime.itkdev.dk/)** og bygger på princippet:
+Vi registrerer tid i [Leantime](https://itk-leantime.itkdev.dk/). Tidsregistreringen tager udgangspunkt i OS2s ydelsesområder og suppleres af opgaver til registrering af intern tid, kompetenceudvikling, transport, pause og fravær.
 
-> **En registrering = ét projekt (hvor) + én opgave (hvad) + ét tag på opgaven (type) + tid (hvor længe).**
+> **En registrering = ét projekt + én opgave med ét arbejdstype-tag + tid.**
 
-Systemet er designet til at:
-- være **let at registrere i** (få valg og så vidt muligt foruddefinerede felter)
-- **være forståeligt** (ensartede betegnelser)
-- **understøtte rapportering** (på projekt og tag niveau)
+- **Projekt (hvor):** Det produkt, projekt eller sekretariatsarbejde, som tiden vedrører.
+- **Opgave (hvad):** Som udgangspunkt en af de foruddefinerede standardopgaver.
+- **Tag (type):** Den kategori, der gør det muligt at sammenligne tidsforbrug på tværs af projekter. Tagget er allerede tilknyttet standardopgaven.
+- **Tid (hvor længe):** Den anvendte tid, registreret i kvarte timer.
 
+## 2. Vælg projekt
 
-## 2. Grundprincipper
+### OS2-produkter og -projekter
 
-- **Projekt = hvor** du arbejder (OS2-projekt, OS2-produkt eller sekretariatsarbejde).  
-- **Opgave (to-do) = hvad** du laver (kort titel på opgaven).  
-- **Tag på opgaven = type** kategori for det du laver (tags beskrives længere nede).  
-- **Tid = hvor længe** du har brugt (i kvarte timer).  
+Arbejde, der vedrører et bestemt produkt eller projekt, registreres på det pågældende Leantime-projekt, uanset hvilken ydelse der leveres. Eksempler er OS2valghalla, OS2iot og OS2ai.
 
+### Sekretariatsarbejde
 
-## 3. Projekter i OS2-sekretariatet
+Arbejdet registreres på projektet til sekretariatsarbejde, når det vedrører foreningen eller sekretariatet generelt, eller når det er en tværgående indsats, som ikke meningsfuldt kan henføres til ét bestemt produkt eller projekt. Her registreres som udgangspunkt også generel intern tid, kompetenceudvikling, pause og fravær.
 
-For at holde systemet overskueligt arbejder vi med et udgangspunkt af en fast og begrænset liste af projekter (hvor).  
-Listen omfatter både OS2-produkter, OS2-projekter og sekretariatsarbejde.
+### Større indsatser og arrangementer
 
-### A. OS2-produkter og -projekter
-Produkter, hvor sekretariatet har en aktiv rolle er oprettet som standard f.eks.:
-- OS2valghalla  
-- OS2iot  
-- OS2ai  
-- OS2opendata  
-- OS2skole 
+Større afgrænsede indsatser kan have deres eget projekt, når det er hensigtsmæssigt at følge ressourceforbruget særskilt. Det kan eksempelvis være et større arrangement eller udviklingen af et fælles værktøj.
 
-Kontakt Rasmus for oprettelse af nye leantime projekter. Disse oprettes som en kopi af OS2 projektskabelon i leantime. 
+Kontakt Rasmus, hvis der er behov for at oprette et nyt projekt. Nye projekter oprettes som en kopi af OS2s projektskabelon i Leantime, så de samme standardopgaver og tags er tilgængelige.
 
-### B. Sekretariatsarbejde
-Projektet bruges til langt de fleste opgaver sekretariatet udfører. Det er f.eks.:
+## 3. Vælg standardopgave
 
-- Generel støtte og rådgivning til OS2-produkter, hvor arbejdet ikke entydigt hører under ét specifikt produkt.
-- Udarbejdelse af beslutningsoplæg, referater, strategisk sparring og opfølgning.
-- Nyhedsbreve, hjemmeside, SoMe, oplæg, presse og events.
-- Kontakt til medlemmer, onboarding, medlemsopfølgning, netværk og samarbejde.
-- Samarbejde med KL, KOMBIT, EU, OSPO’er og fællesoffentlige initiativer.
-- Kurser, konferencer, oplæg og intern læring.
-- Økonomi, fakturaer, kontrakter, kontoplan, personale og daglige driftsopgaver.
+OS2s projektskabelon indeholder 15 standardopgaver: ti ydelsesområder og fem supplerende registreringsopgaver. Alle er oprettet med et tilhørende tag.
 
-### C. Større projekter og årlige aktiviteter
-Projekter hvor det vurderes at det er hensigtsmæssigt at registrere opgaver og tid selvstændigt frem for på projektet til sekretariatsarbejde.
+Vælg den standardopgave, der bedst beskriver arbejdets primære formål. Det er formålet med arbejdet, ikke medarbejderens rolle eller arbejdsformen (fx møde, mail eller dokumentation), der afgør kategorien.
 
-Det kan f.eks. være:
-- Planlægning, forberedelse og afholdelse af OS2’s årsmøde og generalforsamling.
-- Planlægning og gennemførelse af fællesskabsdage, leverandørmøder og samarbejdsevents.
-- Udvikling og implementering af ny værktøjer.
+Brug standardopgaverne til almindelig tidsregistrering. Der er ikke behov for at oprette en ny opgave for hvert møde eller hver mindre aktivitet. Har du behov for en særskilt opgave til en konkret leverance eller opfølgning, kan du oprette den og tilknytte det relevante eksisterende tag.
 
+[Oversigt over standardopgaver](opgaver_tidsregistrering){: .btn }
 
-## 4. Tags (kategorier for opgavetype)
+## 4. Tags og rapportering
 
-De faste **tags** bruges til at klassificere opgaven (to-do) på tværs af projekter.  
-Formålet er at sikre ensartet og konsistent brug af tags i tidsregistreringen.  
-Tags er vigtigt i forhold til rapporter da det disse udarbejdes med afsæt i Tags.
-Hver registrering skal have ét primært arbejdstype-tag.
+Tags gør det muligt at opgøre ressourceforbruget pr. ydelsesområde på tværs af projekter. Supplerende registreringer kan opgøres særskilt.
 
-[Oversigt over tags samt formål](tags_tidsregistrering){: .btn }
+Standardopgaverne er allerede tagget. Ved oprettelse af egne opgaver skal du tilknytte ét eksisterende arbejdstype-tag. Undgå egne varianter af tags, da forskellige stavemåder kan give uensartede rapporter.
 
-## 5. Faste opgaver
+[Oversigt over tags og deres anvendelse](tags_tidsregistrering){: .btn }
 
-Der er oprettet en række foruddefinerede opgaver i OS2s projektskabelon.  
-Disse er allerede markeret med tag og kan anvendes til registrering af tid såfremt opgaver som løses matcher beskrivelsen.  
+## 5. Registrering i Leantime
 
-[Oversigt over faste opgaver oprettet i leantime samt formål](opgaver_tidsregistrering){: .btn }
+1. Åbn Leantime og gå til Timetable → New registration (tidsregistrering → ny registrering).
+2. Vælg den relevante opgave på det rigtige projekt.
+3. Angiv tidsforbrug (Time spent) og dato.
+4. Gem registreringen.
 
-
-## 6. Registrering i Leantime
+Hvis du har behov for en særskilt opgave, skal den oprettes på det relevante projekt og forsynes med et eksisterende arbejdstype-tag, inden du registrerer tiden.
 
 ```mermaid
 flowchart TD
-  %% Retning og start
-  A([Start]) --> B[Leantime → Timetable →<br/>New registration]
-  B --> C{Findes to-do allerede?}
-
-  %% Gren: eksisterende to-do
-  C -- Ja --> D
-  subgraph S1 [Eksisterende to-do]
-    D[ Vælg eksisterende To-do ]
-    D --> E[ Indtast Time spent ]
-    E --> G[ Gem registrering ]
-  end
-
-  %% Gren: opret ny to-do
-  C -- Nej --> N1
-  subgraph S2 [Opret ny To-do]
-    N1[ Indtast To-do titel ]
-    N1 --> P[ Vælg Project til To-do ]
-    P --> O[ Opret To-do ]
-    O --> T[ Åbn To-do og tilknyt Tag ]
-    T --> R[ Vælg To-do til registrering ]
-    R --> E2[ Indtast Time spent ]
-    E2 --> H2[ Gem registrering ]
-  end
-
-  %% Fælles slut
-  G --> Z([Færdig])
-  H2 --> Z
+  A([Start]) --> B[Vælg relevant projekt]
+  B --> C{Passende standardopgave eller eksisterende opgave?}
+  C -- Ja --> D[Vælg opgaven]
+  C -- Nej --> E[Opret særskilt opgave på projektet]
+  E --> F[Tilknyt eksisterende arbejdstype-tag]
+  F --> D
+  D --> G[Angiv dato og tidsforbrug]
+  G --> H[Gem registrering]
+  H --> I([Færdig])
 ```
 
-> Brug korte, sigende opgavetitler – f.eks. *“Udarbejde governance-rapport”* eller *“Forberede OS2-seminar”*.  
-> Tilknyt altid et tag til opgaven.  
-> Tværgående opgaver registreres som sekretariatsarbejde mens opgaver på specifikke projekter registreres her.  
+## 6. Eksempler
+
+| Aktivitet | Projekt | Standardopgave |
+|---|---|---|
+| Facilitering af styregruppemøde i OS2iot | OS2iot | Governance og organisationsudvikling |
+| Teknisk gennemgang af OS2ai | OS2ai | IT-arkitektur og teknisk kvalitet |
+| Udarbejdelse af en generisk governance-skabelon | Sekretariatsarbejde | Fælles værktøjskasse, metoder og principper |
+| Strategisk dialog med KL | Sekretariatsarbejde | Interessevaretagelse og strategiske relationer |
+| Fakturabehandling for OS2valghalla | OS2valghalla | Forretningsdrift og administration |
+| Generelt internt sekretariatsmøde | Sekretariatsarbejde | Internt møde (ITK, OS2) |
 
 ## 7. Regler og gode vaner
-- En registrering = ét projekt + én opgave + ét tag + tid.  
-- Brug konsekvente navne for projekter (fx “OS2 valghalla” med mellemrum så det er søgbart).  
-- Del tiden op, hvis en opgave dækker flere projekter.   
-- Brug samme kategorisering på tværs af projekter og opgaver for at sikre sammenlignelig rapportering.
-- Fravær: Alt fravær registreres som *Fravær*. Der skelnes ikke mellem ferie, sygdom eller andre årsager til fravær. Registreringen viser alene, at medarbejderen ikke arbejder.
+
+- Registrer løbende og anvend samme kategorisering på tværs af projekter.
+- Del tiden op, hvis arbejdet meningsfuldt kan fordeles på flere projekter eller ydelsesområder. Registrer ikke samme tid flere gange.
+- Møder, mails og dokumentation registreres efter deres faglige formål. Intern tid bruges til generelle interne møder uden et tydeligt ydelsesformål.
+- Transport uden aktivt arbejde registreres som transport, når den indgår i den tid, der skal registreres. Arbejde under transport registreres efter arbejdets formål.
+- Alt registreringspligtigt fravær registreres som Fravær uden angivelse af årsag.
+- Brug de eksisterende tags og standardopgaver. Hvis en kategori gentagne gange ikke dækker behovet, så tag det op i sekretariatet.
+
+## 8. Brug af tidsdata
+
+Tidsdata giver mulighed for at følge ressourceforbrug både pr. projekt og pr. ydelsesområde. De fem supplerende kategorier skal kunne vises særskilt fra ydelsesområderne. Tidsforbrug viser, hvor ressourcerne anvendes, men er ikke i sig selv et mål for kvalitet, værdi eller produktivitet.
+
+Ved sammenligning med tidligere perioder skal der tages højde for ændringen i opgave- og tagstrukturen.
