@@ -19,7 +19,7 @@ Følgende er en oversigt over hvordan godkender kontaktes samt hvilken myndighed
 | XG-9212045260 | OS2valghalla      | os2valghalla@os2.eu      | Aarhus Kommune v. MBA, ITK (OS2-sekretariatet) |
 | XG-9212045270 | OS2faktor         | os2faktor@os2.eu         |                                                |
 | XG-9212045280 | OS2udoglær        | os2uloglaer@os2.eu       | Aarhus Kommune v. Børnekulturhuset             |
-| XG-9212045290 | OS2flytjord       | os2flytjord@os2.eu       | Aarhus Kommune v. MTM                          |
+| XG-9212045290 | OS2flytjord       | flytjord@os2.eu          | Aarhus Kommune v. MTM                          |
 | XG-9212045300 | OS2kle            | os2kle@os2.eu            |                                                |
 | XG-9212045310 | OS2sync           | os2sync@os2.eu           |                                                |
 | XG-9212045320 | OS2forms          | os2forms@os2.eu          | Holstebro Kommune og Aarhus Kommune            |
@@ -27,7 +27,7 @@ Følgende er en oversigt over hvordan godkender kontaktes samt hvilken myndighed
 | XG-9212045340 | OS2display        | os2display@os2.eu        | Sønderborg Kommune                             |
 | XG-9212045350 | OS2iot            | os2iot@os2.eu            | Aarhus Kommune v. MBA, ITK (OS2-sekretariatet) |
 | XG-9212045370 | OS2mo             | os2mo@os2.eu             | Holstebro Kommune                              |
-| XG-9212045380 | OS2kitos          | info@kitos.dk            | Ballerup Kommune                               |
+| XG-9212045380 | OS2kitos          | kitos@os2.eu             | Ballerup Kommune                               |
 | XG-9212045390 | OS2skoledata      | os2skoledata@os2.eu      |                                                |
 | XG-9212045400 | OS2sofd           | os2sofd@os2.eu           | Syddjurs Kommune                               |
 | XG-9212045410 | OS2compliance     | os2compliance@os2.eu     | Ishøj Kommune                                  |
