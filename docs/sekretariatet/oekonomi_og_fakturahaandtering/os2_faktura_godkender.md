@@ -41,7 +41,7 @@ Følgende er en oversigt over hvordan godkender kontaktes samt hvilken myndighed
 | XG-9212045500 | OS2connector      | os2connector@os2.eu      | OS2fleetoptimiser                              |
 | XG-9212045510 | OS2opendatadk     | os2opendatadk@os2.eu     | Aarhus Kommune v. MBA, ITK                     |
 | XG-9212045520 | OS2aiheatcontrol  | os2aiheatcontrol@os2.eu  | 4BC (leverandør)                               |
-| XG-9212045521 |                   |                          |                                                |
+| XG-9212045521 | OS2ai storskala   | os2ai@os2.eu             | Aarhus Kommune v. MBA, ITK                     |
 | XG-9212045522 | OS2fri            | os2fri@os2.eu            | Aarhus Kommune v. MBA, ITK (OS2-sekretariatet) |
 | XG-9212045523 | KL OS2skole       | os2skole@os2.eu          | Syddjurs Kommune                               |
 | XG-9212045524 | OS2template       | os2template@os2.eu       | Aarhus Kommune v. MBA, ITK                     |

@@ -114,7 +114,7 @@ Alle OS2-produkter anvender samme kontoplan. Udskift xxx med det produktspecifik
 | OS2connector      | XG-9212045500 |
 | OS2opendatadk     | XG-9212045510 |
 | OS2aiheatcontrol  | XG-9212045520 |
-| 					| XG-9212045521 |
+| OS2ai storskala	| XG-9212045521 |
 | OS2fri            | XG-9212045522 |
 | KL OS2skole       | XG-9212045523 |
 | OS2template       | XG-9212045524 |
